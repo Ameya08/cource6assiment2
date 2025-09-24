@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="MedicareSuite">
+  <test name="UI Tests">
+    <classes>
+      <class name="tests.SignUpTest"/>
+      <class name="tests.LoginTest"/>
+      <class name="tests.LoginNegativeTest"/>
+      <class name="tests.AddToCartTest"/>
+    </classes>
+  </test>
+  <test name="API Tests">
+    <classes>
+      <class name="api.ApiTests"/>
+    </classes>
+  </test>
+</suite>
